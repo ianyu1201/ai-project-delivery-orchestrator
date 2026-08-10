@@ -1,5 +1,8 @@
 # AI Project Delivery Orchestrator
 
+> [!IMPORTANT]
+> 本仓库已迁移到 [`ai-project-delivery-suite`](https://github.com/ianyu1201/ai-project-delivery-suite/tree/main/plugins/ai-project-delivery-suite/skills/ai-project-delivery-orchestrator)。这里保留为只读历史和旧链接入口，不再接受功能更新。请在新的单仓库中安装、提交 Issue 或发起 PR。
+
 [![Skill CI](https://github.com/ianyu1201/ai-project-delivery-orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/ianyu1201/ai-project-delivery-orchestrator/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
